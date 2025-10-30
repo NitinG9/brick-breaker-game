@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brick Breaker Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🧱 Brick Breaker</h1>
+
+  <div id="modeSelection">
+    <h2>Select Difficulty</h2>
+    <button onclick="startGame('easy')">Easy</button>
+    <button onclick="startGame('normal')">Normal</button>
+    <button onclick="startGame('hard')">Hard</button>
+  </div>
+
+  <canvas id="gameCanvas" width="480" height="320" style="display:none;"></canvas>
+
+  <div id="controls" style="display:none;">
+    <button id="startBtn">▶ Start</button>
+    <button id="pauseBtn">⏸ Pause</button>
+    <button id="restartBtn">🔁 Restart</button>
+    <button id="abortBtn">❌ Abort</button>
+    <div id="score">Score: 0 | Lives: 3 | Level: 1</div>
+  </div>
+
+  <audio id="bgMusic" src="https://cdn.pixabay.com/download/audio/2022/03/14/audio_59c3a89438.mp3?filename=relaxing-gaming-music-140983.mp3" loop></audio>
+  <audio id="hitSound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_9f94c3d7b8.mp3?filename=pop-94319.mp3"></audio>
+  <audio id="loseSound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7a82aaf6a1.mp3?filename=lose-93685.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
